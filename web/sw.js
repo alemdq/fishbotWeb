@@ -1,5 +1,5 @@
 /* Guarda la web y el último pronóstico en el celu, para verlos sin señal. */
-const CACHE = 'escollera-v1';
+const CACHE = 'escollera-v2';
 const BASE = ['./', 'index.html', 'estilos.css', 'app.js', 'manifest.webmanifest', 'icono-192.png', 'icono-180.png'];
 
 self.addEventListener('install', (e) => {
